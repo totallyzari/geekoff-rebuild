@@ -1,0 +1,30 @@
+﻿{"ATLAS": {"SPRITES":[ 
+{"SPRITE" : {"name": "0001","x":337,"y":435,"w":331,"h":388,"rotated": false}},
+{"SPRITE" : {"name": "0002","x":0,"y":435,"w":337,"h":390,"rotated": false}},
+{"SPRITE" : {"name": "0003","x":1052,"y":0,"w":344,"h":460,"rotated": false}},
+{"SPRITE" : {"name": "0004","x":1396,"y":0,"w":343,"h":460,"rotated": false}},
+{"SPRITE" : {"name": "0005","x":0,"y":0,"w":526,"h":435,"rotated": false}},
+{"SPRITE" : {"name": "0006","x":526,"y":0,"w":526,"h":435,"rotated": false}},
+{"SPRITE" : {"name": "0007","x":1739,"y":0,"w":278,"h":311,"rotated": true}},
+{"SPRITE" : {"name": "0008","x":1739,"y":311,"w":278,"h":311,"rotated": true}},
+{"SPRITE" : {"name": "0009","x":337,"y":435,"w":331,"h":388,"rotated": false}},
+{"SPRITE" : {"name": "0010","x":0,"y":435,"w":337,"h":390,"rotated": false}},
+{"SPRITE" : {"name": "0011","x":668,"y":435,"w":297,"h":248,"rotated": false}},
+{"SPRITE" : {"name": "0012","x":1282,"y":661,"w":195,"h":324,"rotated": true}},
+{"SPRITE" : {"name": "0013","x":668,"y":683,"w":195,"h":317,"rotated": true}},
+{"SPRITE" : {"name": "0014","x":965,"y":460,"w":317,"h":205,"rotated": false}},
+{"SPRITE" : {"name": "0015","x":965,"y":665,"w":317,"h":198,"rotated": false}},
+{"SPRITE" : {"name": "0016","x":965,"y":460,"w":317,"h":205,"rotated": false}},
+{"SPRITE" : {"name": "0017","x":965,"y":665,"w":317,"h":198,"rotated": false}},
+{"SPRITE" : {"name": "0018","x":1282,"y":460,"w":317,"h":201,"rotated": false}},
+{"SPRITE" : {"name": "0019","x":1599,"y":622,"w":317,"h":201,"rotated": false}}
+]},
+"meta": {
+"app": "Adobe Animate",
+"version": "22.0.4.185",
+"image": "spritemap1.png",
+"format": "RGBA8888",
+"size": {"w":2017,"h":1000},
+"resolution": "1"
+}
+}

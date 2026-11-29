@@ -78,44 +78,30 @@
       "zIndex": 99
     },
     {
-      "alpha": 1,
-      "angle": 0,
-      "animType": "sparrow",
+      "name": "bigahhweedster",
+      "assetPath": "stages/parkinglot/weedster",
+      "zIndex": 21,
+      "animType": "animateatlas",
+      "position": [190, -1600],
+      "scale": [1.2, 1.2],
+      "scroll": [1, 1],
+      "danceEvery": 1,
       "animations": [
         {
-          "assetPath": "stages/parkinglot/bigahhweedster",
-          "flipX": false,
-          "flipY": false,
-          "frameIndices": [          ],
-          "frameRate": 24,
-          "looped": true,
-          "name": "bigahhweedster",
-          "offsets": [
-            0,
-            0
-          ],
-          "prefix": "weedster bg"
+          "name": "weedster bg",
+          "prefix": "weedster bg",
+          "looped": true
+        },
+        {
+          "name": "whyareyoulookingatme",
+          "prefix": "whyareyoulookingatme",
+          "looped": false
         }
       ],
-      "assetPath": "stages/parkinglot/bigahhweedster",
-      "blend": "",
-      "color": "#FFFFFF",
-      "danceEvery": 0,
-      "flipX": false,
-      "flipY": false,
-      "isPixel": false,
-      "name": "bigahhweedster",
-      "position": [
-        298,
-        -1600
-      ],
-      "scale": 1,
-      "scroll": [
-        1,
-        1
-      ],
-      "startingAnimation": "bigahhweedster",
-      "zIndex": 21
+      "atlasSettings": {
+        "applyStageMatrix": true
+      },
+      "startingAnimation": "weedster bg"
     },
     {
       "alpha": 1,
@@ -167,7 +153,7 @@
         -100
       ],
       "position": [
-        1048.775,
+        1348.775,
         911.3
       ],
       "scale": 1,
@@ -214,5 +200,6 @@
       "zIndex": 50
     }
   },
-  "cameraZoom": 0.7
+  "cameraZoom": 0.7,
+  "directory": "shared"
 }
