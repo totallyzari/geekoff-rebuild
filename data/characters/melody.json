@@ -67,10 +67,6 @@
 			"frameRate": 24
 		},
 		{
-			"offsets": [
-				49,
-				-15
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "melody left",
@@ -80,10 +76,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				49,
-				-15
-			],
 			"frameIndices": [
 				3,
 				4,
@@ -109,10 +101,6 @@
 			"frameRate": 24
 		},
 		{
-			"offsets": [
-				-2,
-				-60
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "melody down",
@@ -122,10 +110,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				0,
-				-59
-			],
 			"frameIndices": [
 				3,
 				4,
@@ -151,10 +135,6 @@
 			"frameRate": 24
 		},
 		{
-			"offsets": [
-				35,
-				59
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "melody up",
@@ -164,10 +144,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				39,
-				62
-			],
 			"frameIndices": [
 				3,
 				4,
@@ -193,10 +169,6 @@
 			"frameRate": 24
 		},
 		{
-			"offsets": [
-				18,
-				-13
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "melody right",
@@ -206,10 +178,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				20,
-				-12
-			],
 			"frameIndices": [
 				3,
 				4,
@@ -235,10 +203,6 @@
 			"frameRate": 24
 		},
 		{
-			"offsets": [
-				31,
-				-39
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "melody hey",
@@ -248,10 +212,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				42,
-				-15
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "melody alt left",
@@ -261,10 +221,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				48,
-				-15
-			],
 			"frameIndices": [
 				3,
 				4,
@@ -290,10 +246,6 @@
 			"frameRate": 24
 		},
 		{
-			"offsets": [
-				-13,
-				-60
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "melody alt down",
@@ -303,10 +255,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				0,
-				-56
-			],
 			"frameIndices": [
 				3,
 				4,
@@ -332,10 +280,6 @@
 			"frameRate": 24
 		},
 		{
-			"offsets": [
-				30,
-				59
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "melody alt up",
@@ -345,10 +289,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				30,
-				59
-			],
 			"frameIndices": [
 				3,
 				4,
@@ -374,10 +314,6 @@
 			"frameRate": 24
 		},
 		{
-			"offsets": [
-				-45,
-				-13
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "melody alt right",
@@ -387,10 +323,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				-45,
-				-13
-			],
 			"frameIndices": [
 				3,
 				4,

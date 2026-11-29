@@ -7,7 +7,7 @@
 	],
 	"danceEvery": 1,
 	"scale": 0.95,
-	"name": "Pico (Geek Off)",
+	"name": "Pico (GEEK OFF)",
 	"flipX": true,
 	"cameraOffsets": [
 		0,
@@ -48,10 +48,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				-156,
-				5
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "pico right",
@@ -60,10 +56,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				84,
-				-52
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "pico down",
@@ -72,10 +64,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				-44,
-				68
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "pico up",
@@ -84,10 +72,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				54,
-				-7
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "pico left",
@@ -96,10 +80,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				63,
-				-10
-			],
 			"flipY": false,
 			"assetPath": "shared:characters/geekpico/playable",
 			"frameRate": 24,
@@ -109,10 +89,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				85,
-				-65
-			],
 			"flipY": false,
 			"assetPath": "shared:characters/geekpico/playable",
 			"frameRate": 24,
@@ -122,10 +98,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				-66,
-				85
-			],
 			"flipY": false,
 			"assetPath": "shared:characters/geekpico/playable",
 			"frameRate": 24,
@@ -135,10 +107,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				-165,
-				5
-			],
 			"flipY": false,
 			"assetPath": "shared:characters/geekpico/playable",
 			"frameRate": 24,
@@ -148,10 +116,6 @@
 			"flipX": false
 		},
 		{
-			"offsets": [
-				75,
-				165
-			],
 			"prefix": "pico die",
 			"frameIndices": [
 				1,
@@ -211,10 +175,6 @@
 			"assetPath": "shared:characters/geekpico/death"
 		},
 		{
-			"offsets": [
-				75,
-				165
-			],
 			"frameIndices": [
 				48,
 				49,
@@ -242,10 +202,6 @@
 			"assetPath": "shared:characters/geekpico/death"
 		},
 		{
-			"offsets": [
-				0,
-				15
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "pico hey",
@@ -255,10 +211,6 @@
 			"assetPath": "shared:characters/geekpico/basic"
 		},
 		{
-			"offsets": [
-				45,
-				9
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "pico grab blunt",
@@ -268,10 +220,6 @@
 			"assetPath": "shared:characters/geekpico/extra"
 		},
 		{
-			"offsets": [
-				55,
-				0
-			],
 			"flipY": false,
 			"frameRate": 24,
 			"prefix": "pico burp",
