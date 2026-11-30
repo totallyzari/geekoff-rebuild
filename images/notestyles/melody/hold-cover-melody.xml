@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="hold-cover-melody.png">
+	<!-- Created with Adobe Animate version 22.0.8.217 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="melody-sustainend0000" x="0" y="0" width="256" height="229"/>
+	<SubTexture name="melody-sustainend0001" x="0" y="0" width="256" height="229"/>
+	<SubTexture name="melody-sustainend0002" x="256" y="0" width="256" height="229"/>
+	<SubTexture name="melody-sustainend0003" x="512" y="0" width="256" height="229"/>
+	<SubTexture name="melody-sustainend0004" x="512" y="0" width="256" height="229"/>
+	<SubTexture name="melody-sustainend0005" x="768" y="0" width="256" height="229"/>
+	<SubTexture name="melody-sustainend0006" x="0" y="229" width="256" height="229"/>
+	<SubTexture name="melody-sustainend0007" x="256" y="229" width="256" height="229"/>
+	<SubTexture name="melody-sustainloop0000" x="512" y="229" width="161" height="125"/>
+	<SubTexture name="melody-sustainloop0001" x="673" y="229" width="161" height="125"/>
+	<SubTexture name="melody-sustainloop0002" x="834" y="229" width="161" height="125"/>
+	<SubTexture name="melody-sustainloop0003" x="512" y="354" width="161" height="125"/>
+	<SubTexture name="melody-sustainpre0000" x="673" y="354" width="98" height="98"/>
+</TextureAtlas>

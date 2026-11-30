@@ -1,3 +1,4 @@
+import funkin.modding.events.ScriptEvent;
 import funkin.data.character.CharacterDataParser;
 import funkin.play.cutscene.VideoCutscene;
 import funkin.play.cutscene.VideoCutscene.CutsceneType;
@@ -11,7 +12,7 @@ import funkin.play.PlayState;
 import flixel.tweens.FlxTween;
 import funkin.play.song.Song;
 import funkin.play.GameOverSubState;
-
+import funkin.data.notestyle.NoteStyleRegistry;
 class ToTheMoonPicoMixSong extends Song
 {
   public function new()
@@ -21,122 +22,33 @@ class ToTheMoonPicoMixSong extends Song
 
   var video1:FunkinVideoSprite;
   var bg:FunkinSprite;
+
   private var pico:BaseCharacter;
   private var darnell:BaseCharacter;
-
   private var melody:BaseCharacter;
-  private var vivi:BaseCharacter;
 
-  private var viviStrumline:Strumline = null;
-  private var viviNoteData:Array<SongNoteData> = null;
+  private var vivi:BaseCharacter;
+	var viviSinging:Bool;
 
   override function onCreate(event:ScriptEvent)
   {
+		super.onCreate();
     GameOverSubState.blueBallSuffix = "-silence";
     GameOverSubState.musicSuffix = '-fuckyou';
-    super.onCreate();
-    
-    viviStrumline = new Strumline(PlayState.instance.noteStyle, false, PlayState.instance.currentChart?.scrollSpeed);
-    viviStrumline.onNoteIncoming.add(PlayState.instance.onStrumlineNoteIncoming);
-
-    PlayState.instance.add(viviStrumline);
-
-    viviStrumline.zIndex = 1500;
-
-    if (viviNoteData != null) viviStrumline.applyNoteData(viviNoteData);
-
-    viviStrumline.visible = false;
-  }
-
-  override function onDestroy(event:ScriptEvent):Void
-  {
-    viviStrumline = null;
-    viviNoteData = null;
-  }
-
-  override function onSongStart(event:ScriptEvent):Void
-  {
-    if (PlayState.instance.startTimestamp > 0)
-    {
-      viviStrumline.handleSkippedNotes();
-    }
   }
 
   override function onUpdate(event:UpdateScriptEvent):Void
   {
     if (PlayState.instance == null || PlayState.instance.isInCutscene) return;
-
-    if (viviStrumline?.notes?.members == null) return;
-
-    for (note in viviStrumline.notes.members)
-    {
-      if (note == null) continue;
-
-      var r = GRhythmUtil.processWindow(note, false);
-      if (r.botplayHit)
-      {
-        if (vivi != null)
-        {
-          switch (note.noteData.kind)
-          {
-            case "noanim":
-
-            default:
-              vivi.playSingAnimation(note.noteData.getDirection(), false);
-              vivi.holdTimer = 0;
-          }
-        }
-
-        viviStrumline.hitNote(note);
-
-        if (note.holdNoteSprite != null)
-        {
-          viviStrumline.playNoteHoldCover(note.holdNoteSprite);
-        }
-      }
-    }
-
-    for (holdNote in viviStrumline.notes.members)
-    {
-      if (holdNote != null || !holdNote.alive || holdNote.noteData == null) continue;
-
-      if (holdNote.hitNote && !holdNote.missedNote && holdNote.sustainLength > 0)
-      {
-        if (vivi != null && vivi.isSinging()) vivi.holdTimer = 0;
-      }
-
-      if (holdNote.missedNote && !holdNote.handledMiss)
-      {
-        holdNote.handledMiss = true;
-
-        if (vivi != null) vivi.playSingAnimation(holdNote.noteData.getDirection(), true);
-      }
-    }
   }
 
   override function onSongLoaded(event:SongLoadScriptEvent)
   {
-    if (PlayState.instance.needsReset)
-    {
-      viviStrumline?.clean();
-    }
-
-    new FlxTimer().start(0.5, function(tmr:FlxTimer)
-    {
-      trace("RESET VWOOSH");
-      if (viviStrumline.notes.length == 0) viviStrumline.updateNotes();
-      viviStrumline.vwooshInNotes();
-    });
-
-    viviNoteData = PlayState.instance.currentSong.getDifficulty("vivising", "pico").notes;
-
-    if (viviStrumline != null && viviNoteData != null)
-    {
-      viviStrumline.applyNoteData(viviNoteData);
-    }
-
     if (pico == null) pico = PlayState.instance.currentStage.getPlayer();
     if (melody == null) melody = PlayState.instance.currentStage.getOpponent();
+		if (vivi == null) vivi = PlayState.instance.currentStage.getGirlfriend();
+
+		viviSinging = false;
 
     // positions 1
     pico.x += 0;
@@ -154,15 +66,6 @@ class ToTheMoonPicoMixSong extends Song
         darnell.cameraFocusPoint.x += stageCharData.cameraOffsets[0];
         darnell.cameraFocusPoint.y += stageCharData.cameraOffsets[1];
       }
-      {
-        var stageCharData = PlayState.instance.currentStage._data.characters.dad;
-        var finalScale:Float = vivi.getBaseScale() * stageCharData.scale;
-        vivi.setScale(finalScale);
-        vivi.resetCharacter(true);
-
-        vivi.cameraFocusPoint.x += stageCharData.cameraOffsets[0];
-        vivi.cameraFocusPoint.y += stageCharData.cameraOffsets[1];
-      }
       return;
     }
 
@@ -171,38 +74,21 @@ class ToTheMoonPicoMixSong extends Song
     PlayState.instance.currentStage.addCharacter(darnell, CharacterType.BF);
     darnell.zIndex = pico.zIndex - 1;
 
-    vivi = CharacterDataParser.fetchCharacter("vivi-opponent");
-    PlayState.instance.currentStage.addCharacter(vivi, CharacterType.DAD);
-    vivi.zIndex = melody.zIndex - 1;
-
     switchPlayer(false);
 
     // positions 2
     darnell.x -= 120;
     darnell.y -= 100;
 
-    vivi.x += 120;
-    vivi.y -= 100;
-
     darnell.originalPosition.x = darnell.x;
     darnell.originalPosition.y = darnell.y;
-    vivi.originalPosition.x = vivi.x;
-    vivi.originalPosition.y = vivi.y;
-
-    {
-      vivi.characterType = CharacterType.OTHER;
-      melody.characterType = CharacterType.DAD;
-
-      @:privateAccess
-      {
-        PlayState.instance.currentStage.characters.set("dad", melody);
-        PlayState.instance.currentStage.characters.set("dad2", vivi);
-      }
-
-      melody.initHealthIcon(true);
-    }
 
     PlayState.instance.currentStage.refresh();
+  }
+
+  override function onSongStart(event:ScriptEvent) {
+    super.onSongStart(event);
+		PlayState.instance.playerStrumline.noteStyle = NoteStyleRegistry.instance.fetchEntry('funkin');
   }
 
   function switchPlayer(toDarnell:Bool)
@@ -219,6 +105,41 @@ class ToTheMoonPicoMixSong extends Song
     (toDarnell ? darnell : pico).initHealthIcon(false);
   }
 
+	override public function onNoteHit(event) {
+		super.onNoteHit();
+
+    // this only applies to the opponent notes
+		if (event.note.noteData.getMustHitNote()) return;
+
+		if (event.note.noteData.kind == "vivi-sing") {
+
+			// checks if vivi isn't singing so we don't have to apply the icon again
+			if (!viviSinging) vivi.initHealthIcon(true);
+
+      // after changing the icon, set her singing to true
+			viviSinging = true;
+
+      // change her character type. we can't have 2 dad characters at once,
+      // so melody temporarily becomes the gf character
+			vivi.characterType = CharacterType.DAD;
+			melody.characterType = CharacterType.GF;
+      
+      // stuff fucks up if we don't kill her
+			melody.alive = false;
+
+      // play vivi's sing anims
+			vivi.playSingAnimation(event.note.noteData.getDirection(), false);
+		} else {
+			if (viviSinging) melody.initHealthIcon(true);
+      viviSinging = false;
+
+			vivi.characterType = CharacterType.GF;
+			melody.characterType = CharacterType.DAD;
+
+			melody.alive = true;
+		}
+	}
+
   function onResetStage():Void
   {
     switchPlayer(false);
@@ -233,7 +154,7 @@ class ToTheMoonPicoMixSong extends Song
       case 975, 1168, 1520, 1648:
         switchPlayer(false);
       case 1936:
-        FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 1);
+        FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 0.5);
       case 1944:
         VideoCutscene.play(Paths.videos('endcutscene-2themoon-pico.mp4'), CutsceneType.MIDSONG);
     }
@@ -273,12 +194,12 @@ class ToTheMoonPicoMixSong extends Song
     });
   }
 
-   public function onSongRetry(event:ScriptEvent)
-      {
+  public function onSongRetry(event:ScriptEvent)
+  {
       super.onSongRetry(event);
       PlayState.instance.currentStage.getBoyfriend().visible = true;
 
     FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 0.1);
-     }
+  }
 
 }

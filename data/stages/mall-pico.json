@@ -1,6 +1,6 @@
 {
   "version": "1.0.2",
-  "name": "Mall",
+  "name": "Mall (Erect)",
   "props": [
     {
       "alpha": 1,
@@ -178,8 +178,8 @@
         0
       ],
       "position": [
-        664,
-        744
+        515,
+        1026
       ],
       "scale": 1,
       "scroll": [

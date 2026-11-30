@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="hold-cover-vivi.png">
+	<!-- Created with Adobe Animate version 22.0.8.217 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="vivi-sustainend0000" x="0" y="0" width="256" height="229"/>
+	<SubTexture name="vivi-sustainend0001" x="0" y="0" width="256" height="229"/>
+	<SubTexture name="vivi-sustainend0002" x="256" y="0" width="256" height="229"/>
+	<SubTexture name="vivi-sustainend0003" x="512" y="0" width="256" height="229"/>
+	<SubTexture name="vivi-sustainend0004" x="512" y="0" width="256" height="229"/>
+	<SubTexture name="vivi-sustainend0005" x="768" y="0" width="256" height="229"/>
+	<SubTexture name="vivi-sustainend0006" x="0" y="229" width="256" height="229"/>
+	<SubTexture name="vivi-sustainend0007" x="256" y="229" width="256" height="229"/>
+	<SubTexture name="vivi-sustainloop0000" x="512" y="229" width="161" height="125"/>
+	<SubTexture name="vivi-sustainloop0001" x="673" y="229" width="161" height="125"/>
+	<SubTexture name="vivi-sustainloop0002" x="834" y="229" width="161" height="125"/>
+	<SubTexture name="vivi-sustainloop0003" x="512" y="354" width="161" height="125"/>
+	<SubTexture name="vivi-sustainpre0000" x="673" y="354" width="98" height="98"/>
+</TextureAtlas>

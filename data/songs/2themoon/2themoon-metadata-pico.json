@@ -17,7 +17,7 @@
   ],
   "characters": {
    "player": "pico-geekjeeter",
-   "girlfriend": "",
+   "girlfriend": "vivi-opponent",
    "opponent": "melody-pico",
    "instrumental": "pico",
    "altInstrumentals": [],
@@ -29,7 +29,7 @@
    ]
   },
   "stage": "mall-pico",
-  "noteStyle": "funkin",
+  "noteStyle": "melody",
   "album": "2themoon",
   "stickerPack": "geek-2themoon",
   "ratings": {

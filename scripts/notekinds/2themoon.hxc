@@ -1,0 +1,9 @@
+import funkin.play.notes.notekind.NoteKind;
+
+class ViviNotes extends NoteKind
+{
+	public function new(noteKind:String, description:String = "", ?noteStyleId:String, ?params:Array<NoteKindParam>)
+    {
+		super("vivi-sing", "Vivi Notes", "vivi-sing");
+	}
+}
