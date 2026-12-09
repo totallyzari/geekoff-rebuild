@@ -370,7 +370,7 @@
 			"frameRate": 24,
 			"prefix": "gf leftreturn",
 			"name": "leftreturn",
-			"looped": true,
+			"looped": false,
 			"flipX": false,
 			"animType": "framelabel"
 		},
@@ -383,7 +383,7 @@
 			"frameRate": 24,
 			"prefix": "gf rightreturn",
 			"name": "rightreturn",
-			"looped": true,
+			"looped": false,
 			"flipX": false,
 			"animType": "framelabel"
 		}
