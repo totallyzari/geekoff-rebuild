@@ -6,6 +6,8 @@ import funkin.play.PlayState;
 import funkin.Paths;
 import funkin.play.cutscene.VideoCutscene;
 import funkin.graphics.video.FunkinVideoSprite;
+import flixel.tweens.FlxTween;
+import flixel.tweens.FlxEase;
 
 import funkin.play.PlayStatePlaylist;
 
@@ -18,6 +20,24 @@ class CaliClearSong extends Song {
 
     hasPlayedCutscene = false;
 	}
+
+  function queryAssets(type:AssetType):Array<AssetPath>
+  {
+    var results = super.queryAssets(type);
+
+    switch (type)
+    {
+      case "VIDEO":
+        results = results.concat([
+				Paths.videos('story-cutscene.mp4'),
+				Paths.videos('clouds-caliclear.mp4')
+        ]);
+      default:
+        // nothing
+    }
+
+    return results;
+  }
 
   public override function onCountdownStart(event:CountdownScriptEvent):Void {
 		super.onCountdownStart(event);
@@ -78,26 +98,49 @@ class CaliClearSong extends Song {
       PlayState.instance.playerStrumline.visible = false;
     }
 
-    if (event.step == 1024) {
+    if (event.step == 1024 || event.step == 1152) {
       PlayState.instance.opponentStrumline.visible = false;
+      PlayState.instance.playerStrumline.alpha = 1;
       PlayState.instance.playerStrumline.visible = true;
     }
 
     if (event.step == 1088) {
+			PlayState.instance.opponentStrumline.alpha = 1;
       PlayState.instance.opponentStrumline.visible = true;
-      PlayState.instance.playerStrumline.visible = false;
-    }
-
-    if (event.step == 1152) {
-      PlayState.instance.opponentStrumline.visible = false;
-      PlayState.instance.playerStrumline.visible = true;
+      //PlayState.instance.playerStrumline.visible = false;
     }
 
     if (event.step == 1216) {
-      PlayState.instance.playerStrumline.visible = false;
+      //PlayState.instance.playerStrumline.visible = false;
+    }
+
+		if (event.step == 1012 || event.step == 1016 || event.step == 1020 ||
+		    event.step == 1140 || event.step == 1144 || event.step == 1148) {
+      strumlinePulse(false);
+    }
+
+		if (event.step == 1076 || event.step == 1080 || event.step == 1084) {
+			strumlinePulse(true);
     }
 
 
+    if (event.step == 1092 || event.step == 1220) {
+			FlxTween.tween(PlayState.instance.playerStrumline, {alpha: 0}, 0.5, {ease: FlxEase.expoOut});
+    }
+
+
+  }
+
+  function strumlinePulse(opponent:Bool) {
+    if (opponent) {
+      PlayState.instance.opponentStrumline.visible = true;
+      PlayState.instance.opponentStrumline.alpha = 1;
+			FlxTween.tween(PlayState.instance.opponentStrumline, {alpha: 0}, 0.4, {ease: FlxEase.expoOut});
+    } else {
+			PlayState.instance.playerStrumline.visible = true;
+			PlayState.instance.playerStrumline.alpha = 1;
+			FlxTween.tween(PlayState.instance.playerStrumline, {alpha: 0}, 0.4, {ease: FlxEase.expoOut});
+    }
   }
 
   /**
@@ -128,5 +171,13 @@ class CaliClearSong extends Song {
 
     PlayState.instance.currentStage.remove(video1); // Removes the video to avoid duplicating it
     PlayState.instance.currentStage.refresh();
+
+		PlayState.instance.healthBar.visible = true;
+		PlayState.instance.healthBarBG.visible = true;
+		PlayState.instance.scoreText.visible = true;
+		PlayState.instance.iconP1.visible = true;
+		PlayState.instance.iconP2.visible = true;
+		PlayState.instance.playerStrumline.visible = true;
+		PlayState.instance.opponentStrumline.visible = true;
   }
 }

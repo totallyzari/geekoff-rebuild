@@ -244,7 +244,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -264,7 +265,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -480,7 +482,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -500,7 +503,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -520,7 +524,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -540,7 +545,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -560,7 +566,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -580,7 +587,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -600,7 +608,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -631,7 +640,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "circOut",
+    "ease": "circ",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -651,7 +661,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -691,7 +702,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -711,7 +723,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -731,7 +744,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -771,7 +785,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -791,7 +806,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -811,7 +827,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -831,7 +848,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -851,7 +869,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -871,7 +890,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -891,7 +911,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -911,7 +932,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -931,7 +953,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -951,7 +974,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -962,7 +986,10 @@
    "v": {
     "duration": 4,
     "ease": "INSTANT",
+    "easeDir": "In",
     "mode": "stage",
+    "widescreenScaleX": 0,
+    "widescreenScaleY": 0,
     "zoom": 1.15
    }
   },
@@ -970,11 +997,12 @@
    "t": 65538.4615384615,
    "e": "FocusCamera",
    "v": {
-    "char": 2,
+    "char": 1,
     "duration": 4,
     "ease": "CLASSIC",
+    "easeDir": "In",
     "x": 0,
-    "y": 0
+    "y": -50
    }
   },
   {
@@ -982,7 +1010,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -992,7 +1021,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 5,
-    "ease": "quintIn",
+    "ease": "quint",
+    "easeDir": "In",
     "mode": "stage",
     "zoom": 1.15
    }
@@ -1003,7 +1033,10 @@
    "v": {
     "duration": 4,
     "ease": "INSTANT",
+    "easeDir": "In",
     "mode": "stage",
+    "widescreenScaleX": 0,
+    "widescreenScaleY": 0,
     "zoom": 1.35
    }
   },
@@ -1027,11 +1060,21 @@
    }
   },
   {
+   "t": 66000,
+   "e": "PlayAnimation",
+   "v": {
+    "anim": "hey",
+    "force": true,
+    "target": "dad"
+   }
+  },
+  {
    "t": 66057.6923076923,
    "e": "ZoomCamera",
    "v": {
     "duration": 5,
-    "ease": "quartOut",
+    "ease": "quart",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.25
    }
@@ -1062,7 +1105,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -1082,7 +1126,8 @@
    "e": "ZoomCamera",
    "v": {
     "duration": 4,
-    "ease": "quadOut",
+    "ease": "quad",
+    "easeDir": "Out",
     "mode": "stage",
     "zoom": 1.05
    }
@@ -5731,5 +5776,10 @@
    }
   ]
  },
- "generatedBy": "Friday Night Funkin' - v0.8.6"
+ "_editor": {
+  "eventLayers": [],
+  "comments": [],
+  "subBeatSnaps": {  }
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.7"
 }
