@@ -6,10 +6,10 @@
 	],
 	"applyStageMatrix": false,
 	"death": {
-        "cameraZoom": 1.1,
+        "cameraZoom": 1,
         "preTransitionDelay": 0,
         "cameraOffsets": [
-            -300,
+            350,
             -20
         ]
     },

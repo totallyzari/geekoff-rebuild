@@ -368,7 +368,7 @@
 			"frameRate": 24,
 			"prefix": "nene leftreturn",
 			"name": "leftreturn",
-			"looped": true,
+			"looped": false,
 			"flipX": false,
 			"animType": "framelabel"
 		},
@@ -381,7 +381,7 @@
 			"frameRate": 24,
 			"prefix": "nene rightreturn",
 			"name": "rightreturn",
-			"looped": true,
+			"looped": false,
 			"flipX": false,
 			"animType": "framelabel"
 		}

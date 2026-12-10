@@ -149,9 +149,9 @@ class JeeterJuiceSong extends Song {
 
 		PlayState.instance.currentStage.getDad().playAnimation('kill', 24, false, false, true);
 		new FlxTimer().start(1.75, _ -> {
-			PlayState.instance.currentStage.getDad().playAnimation('kill-loop', 24, false, false, true);
+			PlayState.instance.currentStage.getDad().playAnimation('kill-hold', 24, false, false, true);
 		});
-		PlayState.instance.currentStage.getGirlfriend().playAnimation('shock', 24, false, false, true);
+		PlayState.instance.currentStage.getGirlfriend().playAnimation('shock', 24, true, false, true);
 	}
 
 	function onNoteHit(event:HitNoteScriptEvent) {
