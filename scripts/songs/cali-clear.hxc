@@ -4,6 +4,7 @@ import funkin.play.PlayStatePlaylist;
 import funkin.play.song.Song;
 import funkin.play.PlayState;
 import funkin.Paths;
+import funkin.assets.Assets.AssetType;
 import funkin.play.cutscene.VideoCutscene;
 import funkin.graphics.video.FunkinVideoSprite;
 import flixel.tweens.FlxTween;
@@ -23,15 +24,13 @@ class CaliClearSong extends Song {
 
   function queryAssets(type:AssetType):Array<AssetPath>
   {
-    var results = super.queryAssets(type);
+    var results:Array<AssetPath> = Song.queryAssets(type, entryId, params);
 
     switch (type)
     {
       case "VIDEO":
-        results = results.concat([
-				Paths.videos('story-cutscene.mp4'),
-				Paths.videos('clouds-caliclear.mp4')
-        ]);
+        results.push(Paths.videos('story-cutscene.mp4'));
+        results.push(Paths.videos('clouds-caliclear.mp4'));
       default:
         // nothing
     }

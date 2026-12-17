@@ -11,6 +11,7 @@ import funkin.play.PlayState;
 import funkin.play.cutscene.VideoCutscene;
 import funkin.play.cutscene.VideoCutscene.CutsceneType;
 import funkin.play.song.Song;
+import funkin.save.Save;
 
 class JeeterJuiceSong extends Song {
 	var hasPlayedCutscene:Bool;
@@ -18,7 +19,7 @@ class JeeterJuiceSong extends Song {
 	var wasInGameOver:Bool;
 	var lastHitNote:String;
 	var dadWasSinging:Bool;
-	var isCopyrightEnabled:Bool = false; // TODO: Make this a togglable option
+	var isCopyrightEnabled:Bool;
 	var copyrightNotice:FlxText;
 	var songRestarted:Bool;
 	var timey:FlxTimer;
@@ -32,7 +33,24 @@ class JeeterJuiceSong extends Song {
 		wasInGameOver = false; // Turns true when the player visits the GameOverSubState, then false again when they leave it.
 		lastHitNote = null; // The last note hit by the opponent.
 		dadWasSinging = false; // Turns true when the opponent (aka the "dad") is currently in a singing animation.
+		isCopyrightEnabled = Save.instance.modOptions.get('geekCopyright');
 	}
+
+	function queryAssets(type:AssetType):Array<AssetPath>
+  {
+    var results:Array<AssetPath> = Song.queryAssets(type, entryId, params);
+
+    switch (type)
+    {
+      case "VIDEO":
+        results.push(Paths.videos('mandatoryjcsection-jeeterjuice.mp4'));
+        results.push(Paths.videos('endcutscene-jeeterjuice.mp4'));
+      default:
+        // nothing
+    }
+
+    return results;
+  }
 
 	public override function onCreate(event:ScriptEvent) {
 		super.onCreate(event);

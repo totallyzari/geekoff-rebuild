@@ -1,0 +1,89 @@
+package geekoff;
+
+import funkin.PlayerSettings;
+import funkin.modding.module.Module;
+import funkin.util.ReflectUtil;
+import funkin.ui.options.OptionsState;
+import funkin.audio.FunkinSound;
+import funkin.ui.FullScreenScaleMode;
+import flixel.FlxSprite;
+import openfl.media.Sound;
+import funkin.ui.freeplay.FreeplayState;
+import funkin.ui.story.StoryMenuState;
+import funkin.ui.mainmenu.MainMenuState;
+import funkin.ui.title.TitleState;
+import funkin.ui.charSelect.CharSelectSubState;
+import funkin.save.Save;
+import funkin.ui.title.TitleState;
+import funkin.ui.title.AttractState;
+import funkin.modding.ModStore;
+import flixel.FlxG;
+import funkin.Paths;
+#if FEATURE_DEBUG_MENU import funkin.ui.debug.DebugMenuSubState; #end
+#if FEATURE_CHART_EDITOR import funkin.ui.debug.charting.ChartEditorState; #end
+
+class GeekMenuOption extends Module
+{
+  var addedTitle:Bool = false;
+  var shouldSetMenu(get, never);
+  var addedMusic:Bool = false;
+
+  function get_shouldSetMenu()
+  {
+		return (Save.instance.modOptions.get('geekMenu'));
+  }
+
+  override function onUpdate(event:UpdateScriptEvent)
+  {
+    super.onUpdate(event);
+    // TITLE SCREEN
+
+    if (FlxG.state is TitleState)
+    {
+      FlxG.mouse.visible = false;
+
+      if (shouldSetMenu)
+      {
+        if (FlxG.state.logoBl != null && FlxG.state.gfDance != null && FlxG.state.titleText != null && FlxG.state.skippedIntro && !addedTitle)
+        {
+          addedTitle = true;
+          addTitleScreenObjects();
+        }
+				if (TitleState.initialized && !addedMusic)
+        {
+          addedMusic = true;
+					FunkinSound.playMusic('ui/title/girlfriends-ringtone/girlfriends-ringtone', {
+            startingVolume: 1.0,
+            overrideExisting: true,
+            restartTrack: true,
+            persist: true
+          });
+					FlxG.sound.music.fadeIn(4.0, 0.0, 1.0);
+        }
+      }
+    }
+	}
+
+
+  public function onStateChangeEnd(event:StateChangeScriptEvent)
+  {
+    addedTitle = false;
+		addedMusic = false;
+  }
+
+  function addTitleScreenObjects():Void
+  {
+    FlxG.state.gfDance.frames = Paths.getSparrowAtlas('konata-title');
+    FlxG.state.gfDance.shader = FlxG.state.swagShader.shader;
+    FlxG.state.gfDance.x = 700; // + (FullScreenScaleMode.gameCutoutSize.x / 2.5);
+    FlxG.state.gfDance.y = 15;
+
+    FlxG.state.logoBl.frames = Paths.getSparrowAtlas('logo-geek');
+    FlxG.state.logoBl.scale.x = 1;
+    FlxG.state.logoBl.scale.y = 1;
+    FlxG.state.logoBl.x = 14; // + (FullScreenScaleMode.gameCutoutSize.x / 2.5);
+    FlxG.state.logoBl.y = 12;
+
+		FlxG.state.members[2].loadGraphic(Paths.image("bg-geek"));
+  }
+}

@@ -1,0 +1,71 @@
+package geekoff;
+
+import funkin.modding.module.Module;
+import funkin.ui.options.OptionsState;
+import funkin.save.Save;
+import funkin.ui.options.PreferencesMenu;
+import funkin.data.freeplay.player.PlayerRegistry;
+import funkin.ui.freeplay.FreeplayState;
+
+// A main module that handles adding every option instead of having them all in separate scripts
+class GeekPreferences extends Module
+{
+  function new()
+  {
+		super("GeekPreferences");
+  }
+
+  function onStateChangeEnd(callback)
+  {
+    super.onStateChangeEnd(callback);
+
+    if (!(callback.targetState is OptionsState)) return;
+    var preferencePage:PreferencesMenu = callback.targetState.optionsCodex.addPage('geekoff', new PreferencesMenu());
+    preferencePage.onExit.add(function()
+    {
+      FlxG.state.optionsCodex.switchPage('options');
+    });
+
+    preferencePage.preferenceDesc = [];
+    preferencePage.items.clear();
+    preferencePage.preferenceItems.clear();
+    var optionspage = callback.targetState.optionsCodex.pages.get('options');
+    var exit = optionspage.items.getItem("CONTROLS") ?? null;
+    var option = optionspage.createItem("GEEK OFF Options", function() FlxG.state.optionsCodex.switchPage('geekoff'));
+    if (exit != null)
+    {
+      optionspage.items.members.remove(option);
+      optionspage.items.members.insert(optionspage.items.members.indexOf(exit), option);
+    }
+    for (i in 0...optionspage.items.members.length)
+    {
+      var item = optionspage.items.members[i];
+      item.y = 100 + i * 100;
+    }
+
+    var prefs = callback.targetState.optionsCodex.pages.get("geekoff");
+    if (prefs != null)
+    {
+      prefs.createPrefItemCheckbox(
+        'Copyright Friendly Songs',
+			  "Some songs may contain copyrighted material unfit for YouTube's monetization. Toggling this on will censor or replace certain aspects of songs to comply.",
+        function(value:Bool):Void
+        {
+				  Save.instance.modOptions.set('geekCopyright', value);
+          Save.instance.flush();
+        },
+				Save.instance.modOptions.get('geekCopyright')
+      );
+      
+			prefs.createPrefItemCheckbox('GEEK OFF Menus', "Toggle the menus for GEEK OFF.", function(value:Bool):Void {
+				Save.instance.modOptions.set('geekMenu', value);
+				Save.instance.flush();
+			}, Save.instance.modOptions.get('geekMenu'));
+
+			prefs.createPrefItemCheckbox('Hide Extra Events Week', "When enabled, The Extra Events week will be hidden from Story Mode and Freeplay.", function(value:Bool):Void {
+					Save.instance.modOptions.set('killExtraEvents', value);
+					Save.instance.flush();
+				}, Save.instance.modOptions.get('killExtraEvents'));
+    }
+  }
+}
