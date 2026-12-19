@@ -73,17 +73,17 @@ class GeekMenuOption extends Module
 
   function addTitleScreenObjects():Void
   {
-    FlxG.state.gfDance.frames = Paths.getSparrowAtlas('konata-title');
+    FlxG.state.gfDance.frames = Paths.getSparrowAtlas('title/konata-title');
     FlxG.state.gfDance.shader = FlxG.state.swagShader.shader;
     FlxG.state.gfDance.x = 700; // + (FullScreenScaleMode.gameCutoutSize.x / 2.5);
     FlxG.state.gfDance.y = 15;
 
-    FlxG.state.logoBl.frames = Paths.getSparrowAtlas('logo-geek');
+    FlxG.state.logoBl.frames = Paths.getSparrowAtlas('title/logo-geek');
     FlxG.state.logoBl.scale.x = 1;
     FlxG.state.logoBl.scale.y = 1;
     FlxG.state.logoBl.x = 14; // + (FullScreenScaleMode.gameCutoutSize.x / 2.5);
     FlxG.state.logoBl.y = 12;
 
-		FlxG.state.members[2].loadGraphic(Paths.image("bg-geek"));
+		FlxG.state.members[2].loadGraphic(Paths.image("title/bg-geek"));
   }
 }
