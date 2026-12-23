@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "name": "HOW2ROLL (Pico Mix) [GEEK OFF]",
+  "artists": ["[whos.eli]"],
+  "albumArtAsset": "ui/freeplay/albums/how2roll",
+  "albumTitleAsset": "ui/freeplay/albums/geek-text",
+  "albumOSTName": "GEEK OFF OST"
+}

@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "name": "Acid Set [GEEK OFF]",
+  "artist": "[whos.eli]",
+  "stickers": [
+    "ui/loading/stickers/graphics/geek/acidSticker1",
+    "ui/loading/stickers/graphics/geek/acidSticker2",
+    "ui/loading/stickers/graphics/geek/acidSticker3",
+    "ui/loading/stickers/graphics/geek/miscSticker2",
+    "ui/loading/stickers/graphics/geek/miscSticker4",
+    "ui/loading/stickers/graphics/geek/miscSticker5",
+    "ui/loading/stickers/graphics/geek/miscSticker6"
+  ]
+}

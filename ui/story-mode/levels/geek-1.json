@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "name": "GEEK OFF",
+  "titleAsset": "ui/story-mode/levels/geek-1",
+  "props": [{"assetPath": "ui/story-mode/props/geeksquad", "offsets": [100, 60], "animations": [{"name": "idle", "prefix": "geek menu", "frameRate": 24}]}],
+  "background": "#32776D",
+  "capsule": {"name": "GEEK 1"},
+  "songs": ["cali-clear", "alibarbar", "jeeter-juice"]
+}

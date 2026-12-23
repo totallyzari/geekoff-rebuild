@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "name": "BOOF [GEEK OFF]",
+  "artists": ["[whos.eli]"],
+  "albumArtAsset": "ui/freeplay/albums/boof",
+  "albumTitleAsset": "ui/freeplay/albums/geek-text",
+  "albumOSTName": "GEEK OFF OST"
+}

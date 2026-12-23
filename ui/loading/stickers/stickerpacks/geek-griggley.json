@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "name": "Griggley Set [GEEK OFF]",
+  "artist": "[whos.eli]",
+  "stickers": [
+    "ui/loading/stickers/graphics/geek/griggleySticker1",
+    "ui/loading/stickers/graphics/geek/griggleySticker2",
+    "ui/loading/stickers/graphics/geek/griggleySticker3",
+    "ui/loading/stickers/graphics/geek/miscSticker2",
+    "ui/loading/stickers/graphics/geek/miscSticker3",
+    "ui/loading/stickers/graphics/geek/miscSticker4",
+    "ui/loading/stickers/graphics/geek/miscSticker5"
+  ]
+}

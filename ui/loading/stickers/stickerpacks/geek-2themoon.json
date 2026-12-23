@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "name": "2THEMOON Set [GEEK OFF]",
+  "artist": "[whos.eli]",
+  "stickers": [
+    "ui/loading/stickers/graphics/geek/melodySticker1",
+    "ui/loading/stickers/graphics/geek/melodySticker2",
+    "ui/loading/stickers/graphics/geek/melodySticker3",
+    "ui/loading/stickers/graphics/geek/viviSticker1",
+    "ui/loading/stickers/graphics/geek/viviSticker2",
+    "ui/loading/stickers/graphics/geek/viviSticker3",
+    "ui/loading/stickers/graphics/geek/miscSticker1",
+    "ui/loading/stickers/graphics/geek/miscSticker2",
+    "ui/loading/stickers/graphics/geek/miscSticker3",
+    "ui/loading/stickers/graphics/geek/miscSticker4",
+    "ui/loading/stickers/graphics/geek/miscSticker5",
+    "ui/loading/stickers/graphics/geek/miscSticker6",
+    "ui/loading/stickers/graphics/geek/miscSticker7",
+    "ui/loading/stickers/graphics/geek/miscSticker8"
+  ]
+}

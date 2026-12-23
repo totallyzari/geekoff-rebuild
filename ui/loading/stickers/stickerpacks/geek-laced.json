@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "name": "Laced Set [GEEK OFF]",
+  "artist": "[whos.eli]",
+  "stickers": [
+    "ui/loading/stickers/graphics/geek/fakeliSticker",
+    "ui/loading/stickers/graphics/geek/fakenervaSticker",
+    "ui/loading/stickers/graphics/geek/acidSticker3",
+    "ui/loading/stickers/graphics/geek/miscSticker8"
+  ]
+}

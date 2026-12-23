@@ -1,0 +1,280 @@
+{
+	"renderType": "multianimateatlas",
+	"offsets": [
+		26,
+		10
+	],
+	"applyStageMatrix": false,
+	"death": {
+		"cameraZoom": 0.7,
+		"cameraOffsets": [
+			-200,
+			90
+		],
+		"preTransitionDelay": 0
+	},
+	"startingAnimation": "idle",
+	"healthIcon": {
+		"shouldBop": true,
+		"offsets": [
+			0,
+			0
+		],
+		"isPixel": false,
+		"scale": 1,
+		"flipX": false,
+		"id": "bf"
+	},
+	"assetPath": "gameplay/characters/bf-geek/bf-geek",
+	"version": "1.0.0",
+	"danceEvery": 1,
+	"scale": 1,
+	"name": "Boyfriend (GEEK OFF)",
+	"flipX": true,
+	"cameraOffsets": [
+		0,
+		100
+	],
+	"singTime": 8,
+	"isPixel": false,
+	"atlasSettings": {
+		"applyStageMatrix": false,
+		"swfMode": true,
+		"useRenderTexture": false,
+		"cacheOnLoad": false,
+		"filterQuality": 1
+	},
+	"animations": [
+		{
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"frameRate": 24,
+			"prefix": "bf idle",
+			"animType": "framelabel",
+			"flipX": false,
+			"looped": false,
+			"name": "idle"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-4,
+				1
+			],
+			"frameRate": 24,
+			"prefix": "bf left",
+			"animType": "framelabel",
+			"flipX": false,
+			"looped": false,
+			"name": "singLEFT"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				3,
+				-3
+			],
+			"frameRate": 24,
+			"prefix": "bf down",
+			"animType": "framelabel",
+			"flipX": false,
+			"looped": false,
+			"name": "singDOWN"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				5,
+				1
+			],
+			"frameRate": 24,
+			"prefix": "bf up",
+			"animType": "framelabel",
+			"flipX": false,
+			"looped": false,
+			"name": "singUP"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				8,
+				0
+			],
+			"frameRate": 24,
+			"prefix": "bf right",
+			"animType": "framelabel",
+			"flipX": false,
+			"looped": false,
+			"name": "singRIGHT"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-7,
+				1
+			],
+			"frameRate": 24,
+			"prefix": "bf miss left",
+			"animType": "framelabel",
+			"flipX": false,
+			"looped": false,
+			"name": "singLEFTmiss"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				14,
+				1
+			],
+			"frameRate": 24,
+			"prefix": "bf miss down",
+			"animType": "framelabel",
+			"flipX": false,
+			"looped": false,
+			"name": "singDOWNmiss"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				-4,
+				1
+			],
+			"frameRate": 24,
+			"prefix": "bf miss up",
+			"animType": "framelabel",
+			"flipX": false,
+			"looped": false,
+			"name": "singUPmiss"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				10,
+				-4
+			],
+			"frameRate": 24,
+			"prefix": "bf miss right",
+			"animType": "framelabel",
+			"flipX": false,
+			"looped": false,
+			"name": "singRIGHTmiss"
+		},
+		{
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"frameRate": 24,
+			"prefix": "bf hey",
+			"animType": "framelabel",
+			"flipX": false,
+			"looped": false,
+			"name": "hey"
+		},
+		{
+			"offsets": [
+				33,
+				21
+			],
+			"prefix": "bf die",
+			"name": "firstDeath",
+			"looped": false,
+			"animType": "framelabel",
+			"flipX": false,
+			"flipY": false,
+			"assetPath": "gameplay/characters/bf-geek/bf-geek-dead",
+			"frameRate": 24
+		},
+		{
+			"offsets": [
+				33,
+				21
+			],
+			"prefix": "bf die",
+			"frameIndices": [
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78
+			],
+			"looped": true,
+			"name": "deathLoop",
+			"flipX": false,
+			"animType": "framelabel",
+			"flipY": false,
+			"frameRate": 24,
+			"assetPath": "gameplay/characters/bf-geek/bf-geek-dead"
+		},
+		{
+			"offsets": [
+				88,
+				-77
+			],
+			"prefix": "bf confirm death",
+			"name": "deathConfirm",
+			"looped": false,
+			"animType": "framelabel",
+			"flipX": false,
+			"flipY": false,
+			"assetPath": "gameplay/characters/bf-geek/bf-geek-dead",
+			"frameRate": 24
+		},
+		{
+			"offsets": [
+				416,
+				-50
+			],
+			"prefix": "bf smash hit",
+			"name": "smashhit",
+			"looped": false,
+			"animType": "framelabel",
+			"flipX": false,
+			"flipY": false,
+			"assetPath": "gameplay/characters/bf-geek/bf-geek-extras",
+			"frameRate": 24
+		},
+		{
+			"offsets": [
+				417,
+				-50
+			],
+			"prefix": "bf yeah",
+			"name": "yeah",
+			"looped": false,
+			"animType": "framelabel",
+			"flipX": false,
+			"flipY": false,
+			"assetPath": "gameplay/characters/bf-geek/bf-geek-extras",
+			"frameRate": 24
+		},
+		{
+			"offsets": [
+				417,
+				-49
+			],
+			"prefix": "bf grossed out",
+			"name": "ewww",
+			"looped": false,
+			"animType": "framelabel",
+			"flipX": false,
+			"flipY": false,
+			"assetPath": "gameplay/characters/bf-geek/bf-geek-extras",
+			"frameRate": 24
+		}
+	]
+}
